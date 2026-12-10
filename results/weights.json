@@ -1,0 +1,34 @@
+{
+ "full": {
+  "code_unassisted": 0.04263957344486436,
+  "code_disclosed": 0.01247235297800999,
+  "doc_words": 0.003972215095145771,
+  "reviews": 0.5002611166954595,
+  "issues": 0.3186096012286356
+ },
+ "code_only": {
+  "code_unassisted": 0.07217639891643667,
+  "code_disclosed": 0.029011571614657526
+ },
+ "nofilter": {
+  "code_unassisted": 0.0011578464569112542,
+  "code_disclosed": 0.016803400973761293,
+  "doc_words": 0.005530335034629249,
+  "reviews": 0.9271885586378782,
+  "issues": 0.3884453890531622
+ },
+ "noquarantine": {
+  "code_unassisted": 0.024656712141241193,
+  "code_disclosed": 0.01598939202729583,
+  "doc_words": 0.004313514812875166,
+  "reviews": 0.6515868361904713,
+  "issues": 0.33030475396141307
+ },
+ "noregistry": {
+  "code_unassisted": 0.04173865940799668,
+  "code_disclosed": 0.012328820048113028,
+  "doc_words": 0.0039666913139606,
+  "reviews": 0.5162389608270155,
+  "issues": 0.3310511320703066
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "deploy": {
+  "TraceRegistry": 399951,
+  "ProvenanceAnchor": 662517,
+  "CreditAttestation": 731771,
+  "AIDisclosure": 214195
+ },
+ "setAgent": 45706,
+ "createProject": {
+  "3": 117664,
+  "4": 141105,
+  "5": 164546
+ },
+ "anchorEvent_mean": 51854.26,
+ "anchorEvent_ms_median": 46.08564450063568,
+ "anchorBatch_first": 102513,
+ "anchorBatch_mean": 85411.5,
+ "anchorBatch_ms_median": 27.51235000005181,
+ "anchorVersion_root": 58074,
+ "anchorVersion_child": 80597,
+ "claimRoles": 77856,
+ "endorse": 62860,
+ "endorse_finalising": 65305,
+ "dispute": 37005,
+ "disclose_mean": 54231.2,
+ "verifyInclusion": {
+  "0": 37121,
+  "1": 37657,
+  "2": 38168,
+  "3": 38680,
+  "4": 39180,
+  "5": 39692,
+  "6": 40203,
+  "7": 40715,
+  "8": 41227,
+  "9": 41691,
+  "10": 42226,
+  "11": 42738,
+  "12": 43262,
+  "13": 43738,
+  "14": 44249
+ }
+}

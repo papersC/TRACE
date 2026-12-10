@@ -1,0 +1,12 @@
+test,passed
+outsider cannot anchor a batch,True
+student cannot anchor a batch,True
+non-member cannot claim roles,True
+non-member cannot disclose GenAI use,True
+self-endorsement rejected,True
+double endorsement rejected,True
+endorsing a disputed claim rejected,True
+orphan version rejected,True
+duplicate event rejected,True
+only institution registers projects,True
+invalid role mask refused,True

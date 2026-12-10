@@ -1,0 +1,11 @@
+# generated synthetic cohort (git repositories + platform logs; regenerate with `make data`)
+data/
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# solc lock files and misc
+*.lock
+*.log
+nohup.out

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "TRACE: prototype, cohort generator and experiment code"
+license: MIT
+repository-code: "https://github.com/papersC/TRACE"
+authors:
+  - family-names: Siyam
+    given-names: Nur
+  - family-names: Alqaryouti
+    given-names: Omar
+  - family-names: Akoub
+    given-names: "Moh'd"
+  - family-names: Alrawashdeh
+    given-names: Tawfiq
+  - family-names: "Almi'ani"
+    given-names: Khaled
+preferred-citation:
+  type: article
+  title: "TRACE: An Agentic AI and Blockchain Framework for Verifiable Contribution Attribution in Team Projects and Co-Authored Research"
+  authors:
+    - family-names: Siyam
+      given-names: Nur
+    - family-names: Alqaryouti
+      given-names: Omar
+    - family-names: Akoub
+      given-names: "Moh'd"
+    - family-names: Alrawashdeh
+      given-names: Tawfiq
+    - family-names: "Almi'ani"
+      given-names: Khaled
+  journal: "Frontiers in Artificial Intelligence"
+  year: 2026

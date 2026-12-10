@@ -1,0 +1,26 @@
+{
+ "n_records": 22494,
+ "n_batches": 1169,
+ "mean_batch": 19.242087254063303,
+ "max_batch": 54,
+ "total_gas_batched": 101382645,
+ "total_gas_per_event": 1166409724.44,
+ "reduction": 11.505023610697867,
+ "max_epochs_per_project": 13,
+ "offchain_records_per_s": 36869.96226888323,
+ "tree_benchmark": {
+  "leaves": 100000,
+  "depth": 17,
+  "seconds": 1.8995068229996832
+ },
+ "lifecycle_mean": 3574357.9133333326,
+ "lifecycle_min": 2807657.0,
+ "lifecycle_max": 5413822.6,
+ "lifecycle_batches_mean": 1126473.8333333333,
+ "lifecycle_versions_mean": 944641.0,
+ "lifecycle_endorsements_mean": 825671.7777777778,
+ "agent_time_median_s": 0.10331098599999677,
+ "agent_time_max_s": 0.2397067120000429,
+ "anchorBatch_ms_median": 27.51235000005181,
+ "anchorEvent_ms_median": 46.08564450063568
+}

@@ -1,0 +1,53 @@
+{
+ "groups": 120,
+ "members": 487,
+ "commits": 15560,
+ "archetypes": {
+  "normal": 322,
+  "free_rider": 60,
+  "padder": 55,
+  "contract": 50
+ },
+ "calibration_groups": [
+  1,
+  7,
+  12,
+  13,
+  16,
+  17,
+  22,
+  24,
+  25,
+  30,
+  39,
+  45,
+  46,
+  50,
+  55,
+  60,
+  62,
+  70,
+  72,
+  77,
+  80,
+  84,
+  85,
+  87,
+  88,
+  102,
+  105,
+  110,
+  111,
+  116
+ ],
+ "test_groups": 90,
+ "test_members": 364,
+ "test_free_riders": 110,
+ "test_contract_cheaters": 39,
+ "median_test_repo_commits": 128.0,
+ "team_sizes": {
+  "5": 42,
+  "3": 35,
+  "4": 43
+ }
+}
